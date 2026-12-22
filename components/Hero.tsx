@@ -1,4 +1,4 @@
-import Button from "./Button";
+import Button from "../src/ui/Button";
 
 function Hero() {
   return (

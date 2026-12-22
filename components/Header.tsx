@@ -1,4 +1,4 @@
-import Button from "./Button";
+import Button from "../src/ui/Button";
 import Logo from "./Logo";
 import Navbar from "./Navbar";
 

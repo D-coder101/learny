@@ -22,5 +22,15 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"]
+  "include": [
+    "src",
+    "components/AppLayout.tsx",
+    "components/Group.tsx",
+    "components/Hero.tsx",
+    "components/Logo.tsx",
+    "components/Navbar.tsx",
+    "components/Section.tsx",
+    "components/What.tsx",
+    "components/Header.tsx"
+  ]
 }
