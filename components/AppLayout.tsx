@@ -5,7 +5,7 @@ import Footer from "./Footer";
 
 export default function AppLayout() {
   return (
-    <div className="grid grid-cols-1 grid-rows-[auto_1fr_auto]">
+    <div className="grid grid-cols-1 min-h-screen grid-rows-[auto_1fr_auto]">
       <Header />
 
       <main>
